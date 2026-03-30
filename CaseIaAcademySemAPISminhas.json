@@ -1,5 +1,5 @@
 {
-  "name": "CaseIaAcademy",
+  "name": "CaseIaAcademySemAPISminhas",
   "nodes": [
     {
       "parameters": {
@@ -21,7 +21,7 @@
         -448,
         -144
       ],
-      "id": "d6fa559c-e6c5-4b8e-99a7-4fa9616c2cdf",
+      "id": "197ca4a0-a7f3-43f5-9f84-3aa10a65495b",
       "name": "Schedule Trigger"
     },
     {
@@ -35,7 +35,7 @@
         -224,
         -144
       ],
-      "id": "c3078f1e-ea2b-4f23-ab8d-aaca0cc075b3",
+      "id": "f514c42e-2327-4bc9-a359-35b327f68499",
       "name": "RSS Read"
     },
     {
@@ -52,9 +52,9 @@
         2000,
         64
       ],
-      "id": "f2b61e9a-18bc-4f09-9a80-055de4c8ac30",
+      "id": "9fa89f90-eeb5-4c9d-9442-e79d295325cc",
       "name": "Send a message",
-      "webhookId": "41c26f99-fc7a-41e9-9a85-37e25ac2d163",
+      "webhookId": "b0ed72c2-6af9-425a-a1b5-884e51efb5da",
       "disabled": true
     },
     {
@@ -67,7 +67,7 @@
         0,
         -144
       ],
-      "id": "1736f9d8-f32d-452b-baa9-eef3c2e481ee",
+      "id": "abe45420-267b-4d9d-9f4a-5f617d3b4ad2",
       "name": "Code/Pegar as informações e deixar em bom formato"
     },
     {
@@ -80,7 +80,7 @@
         1840,
         -176
       ],
-      "id": "d64c2e55-9ba7-4785-9b91-9a6f04312574",
+      "id": "aa325eb5-0493-48ca-9e8a-3a515ec69f40",
       "name": "Code/Pegar Relatório"
     },
     {
@@ -93,7 +93,7 @@
         2208,
         -176
       ],
-      "id": "5356f0ad-0f9b-453d-8b48-fc26d81ede24",
+      "id": "724288e5-9039-4b59-aabe-05b865c2f08d",
       "name": "Code/Produzir MarkDownDoRelatório"
     },
     {
@@ -105,7 +105,7 @@
           "parameters": [
             {
               "name": "Authorization",
-              "value": "Bearer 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"
+              "value": "Bearer ColocarAPI"
             }
           ]
         },
@@ -120,7 +120,7 @@
         224,
         -144
       ],
-      "id": "00855892-690d-4e7e-866a-b891932e6bab",
+      "id": "cc917f67-25ae-4324-b97e-8971716dcbd6",
       "name": "HTTP Request/API Triagem e Categorização"
     },
     {
@@ -132,7 +132,7 @@
           "parameters": [
             {
               "name": "Authorization",
-              "value": "Bearer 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"
+              "value": "Bearer ColocarAPI"
             }
           ]
         },
@@ -147,7 +147,7 @@
         608,
         -288
       ],
-      "id": "b02c6db3-d923-4599-a45b-0a3444498325",
+      "id": "be25d58c-e06b-4d31-a9da-15dd66b58af9",
       "name": "HTTP Request/API Analista de Tendências"
     },
     {
@@ -159,7 +159,7 @@
           "parameters": [
             {
               "name": "Authorization",
-              "value": "Bearer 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"
+              "value": "Bearer ColocarAPI"
             }
           ]
         },
@@ -174,7 +174,7 @@
         1120,
         -352
       ],
-      "id": "60d83734-5483-46f2-8062-b20ce9bc2b92",
+      "id": "6533958e-2cb8-44f4-9987-a3fd3366a770",
       "name": "HTTP Request/API Analista de Oportunidades"
     },
     {
@@ -187,9 +187,9 @@
         1344,
         -288
       ],
-      "id": "e587ff01-11b1-4dc6-8329-2873f06e4014",
+      "id": "f3edc541-c05f-4e60-8132-8dca7e76c74c",
       "name": "Wait",
-      "webhookId": "04338506-57bd-4ebd-83c1-9dc56af1ff5f"
+      "webhookId": "43ffb650-2643-4804-bc4a-682e3c8b4650"
     },
     {
       "parameters": {
@@ -201,9 +201,9 @@
         448,
         -288
       ],
-      "id": "a4517c59-47aa-4606-ba09-d6946796e901",
+      "id": "90449713-9aa3-42da-b32a-536ea252c93e",
       "name": "Wait1",
-      "webhookId": "04338506-57bd-4ebd-83c1-9dc56af1ff5f"
+      "webhookId": "24fd6ba8-40cc-46e4-8e57-3ef2b6d7bcf4"
     },
     {
       "parameters": {
@@ -215,9 +215,9 @@
         880,
         -352
       ],
-      "id": "15a3319c-2f4c-47cb-9e05-e96c6136cc8f",
+      "id": "00ff6b7c-250f-41d0-ab52-0db2ce989026",
       "name": "Wait2",
-      "webhookId": "04338506-57bd-4ebd-83c1-9dc56af1ff5f"
+      "webhookId": "087e4a4b-6a72-4c32-8732-ad5b0fb82442"
     },
     {
       "parameters": {
@@ -228,7 +228,7 @@
           "parameters": [
             {
               "name": "Authorization",
-              "value": "Bearer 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"
+              "value": "Bearer ColocarAPI"
             }
           ]
         },
@@ -243,7 +243,7 @@
         1616,
         -176
       ],
-      "id": "033fe87e-7b6b-48c6-8993-4166beefc050",
+      "id": "4d36ea5d-f998-4194-80ee-6cae328e643c",
       "name": "HTTP Request/API Redator Chefe"
     },
     {
@@ -256,7 +256,7 @@
         1088,
         -48
       ],
-      "id": "720dda27-a7ce-4948-b094-ace77d209c35",
+      "id": "99c551e5-1678-4140-a859-2bb82eb1c197",
       "name": "Merge"
     },
     {
@@ -269,13 +269,13 @@
         1296,
         -32
       ],
-      "id": "b2e4febe-06b4-4280-8884-15488ef506fe",
+      "id": "66ff0df2-6b44-4037-8343-847c402a401d",
       "name": "Code in JavaScript"
     },
     {
       "parameters": {
         "method": "POST",
-        "url": "https://discord.com/api/webhooks/1485609190402818140/C2LWcL0GLVUXhTt2eYp6EuFqwTt0vtBUu88QW6W_OIxpW8H6PcpGCKD15HRBD32kBwYb",
+        "url": "https://discord.com/api/webhooks/ColocaroWeebHookDiscord",
         "sendBody": true,
         "contentType": "multipart-form-data",
         "bodyParameters": {
@@ -299,8 +299,38 @@
         2432,
         -176
       ],
-      "id": "2a8663dd-49d6-477c-b160-fb006b4ca61a",
+      "id": "697838be-bbed-4ee1-9bed-a646074e095b",
       "name": "HTTP Request"
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "mode": "list",
+          "value": ""
+        },
+        "messages": {
+          "values": [
+            {}
+          ]
+        },
+        "builtInTools": {},
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1.1,
+      "position": [
+        400,
+        96
+      ],
+      "id": "90475faf-5513-4907-a65a-39a555e623f1",
+      "name": "Message a model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "JKTnjaJqd5M5Gy39",
+          "name": "Google Gemini(PaLM) Api account 5"
+        }
+      }
     }
   ],
   "pinData": {},
@@ -478,12 +508,13 @@
   "active": false,
   "settings": {
     "executionOrder": "v1",
-    "binaryMode": "separate"
+    "binaryMode": "separate",
+    "availableInMCP": false
   },
-  "versionId": "270d2e12-5f55-42c2-a6d0-5dd9cbfab329",
+  "versionId": "fc72c86c-35fd-4417-84ac-1fb2666f6930",
   "meta": {
     "instanceId": "1fd394d936d9c7f2b4d449fafbb2b910985594ab3b3f0d1c6cbbcefc1aa87345"
   },
-  "id": "aK2x0uyH4hjnZGYw",
+  "id": "6szzL0pIf21kVYWm",
   "tags": []
 }
