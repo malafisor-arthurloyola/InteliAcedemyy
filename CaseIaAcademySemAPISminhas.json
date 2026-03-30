@@ -40,7 +40,7 @@
     },
     {
       "parameters": {
-        "sendTo": "malafisor@gmail.com",
+        "sendTo": "umEmailAleatórioaí@gmail.com",
         "subject": "Relatório Semanal de IA — Inteli Academy",
         "emailType": "text",
         "message": "={{ $json.relatorio }}",
